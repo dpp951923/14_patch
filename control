@@ -1,0 +1,9 @@
+﻿Package: com.example.motionspoof
+Name: MotionSpoof
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Human-like CoreMotion stream injection for lab device farms
+Maintainer: local
+Author: local
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
